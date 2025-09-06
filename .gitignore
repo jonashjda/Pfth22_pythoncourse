@@ -1,0 +1,11 @@
+.vscode
+apt.csv
+build/
+dist/
+Jakob/
+Frederik/
+readings/
+Sessions/
+*.spec
+__pycache__/
+Portfolio.zip
